@@ -66,9 +66,9 @@ This project provided practical experience with feature engineering, cross-valid
 ### Repository Structure
 
 ```text
-UpStartInterns_ML_Task03/
+UpStartInterns_ML_Task03
 │
-├── notebooks/
+├── notebooks
 │   └── feature_engineering_and_tuning.ipynb
 │
 ├── README.md
